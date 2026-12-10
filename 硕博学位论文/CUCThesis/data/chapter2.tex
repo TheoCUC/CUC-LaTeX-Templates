@@ -5,9 +5,7 @@
   
   \section{顺序编码制}
   
-  在顺序编码制下，默认的命令同一样，序号置于方括号中，
-  引文页码会放在括号外。
-  统一处引用的连续序号会自动用短横线连接。
+  普通正文使用\verb|\thesiscite|，文中显示方括号上标，当页脚注列出文献信息。引用时可注明页码\thesiscite[42]{zhangkun1994}，也可在一处引用多篇文献\thesiscite{zhangkun1994,zhukezhen1973}。下表展示图表和标题中需要仅标上标时可用的引用命令。
   
   \begin{tabular}{l@{\quad$\Rightarrow$\quad}l}
     \verb|\cite{zhangkun1994}|               & \cite{zhangkun1994}               \\
@@ -18,8 +16,8 @@
   \end{tabular}
 
 
-  注意，引文参考文献的每条都要在正文中标注
-  \cite{zhangkun1994,zhukezhen1973,dupont1974bone,zhengkaiqing1987,%
+  % 下列条目用于展示参考文献表中不同类型的著录格式。
+  \nocite{dupont1974bone,zhengkaiqing1987,%
     jiangxizhou1980,jianduju1994,merkt1995rotational,mellinger1996laser,%
     bixon1996dynamics,mahui1995,carlson1981two,taylor1983scanning,%
     taylor1981study,shimizu1983laser,atkinson1982experimental,%
@@ -29,7 +27,7 @@
     weinstein1974pathogenic,hanjiren1985lun,dizhi1936dizhi,%
     tushuguan1957tushuguanxue,aaas1883science,fugang2000fengsha,%
     xiaoyu2001chubanye,oclc2000about,scitor2000project%
-  }。
+  }
 
   \subsection{三级标题}
 
